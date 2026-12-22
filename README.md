@@ -2,7 +2,9 @@
 
 Globo 3D com o tráfego chegando ao servidor **ao vivo**: acessos HTTP em azul, tentativas de SSH em vermelho.
 
-**Site:** <https://radarenchant.infinitymais.com.br>
+**projeto em equipe** · Loki, Docker, nginx, Apache, Python · [ver no ar](https://radarenchant.infinitymais.com.br) · [portfólio](https://vhbrilhante.github.io/portifolio/)
+
+## O que mostra
 
 - Placar SSH × HTTP, ritmo por minuto, ranking de países, continentes, feed das últimas chegadas e linha do tempo
 - Arcos animados de cada evento até o servidor, países coloridos pela intensidade, tema claro/escuro
@@ -27,7 +29,7 @@ enriquecidos com GeoIP (labels `job`, `result`, `geoip_*`, `status_class`) e dev
 - `GET /api/trafego?range=1h|6h|24h|7d`: totais, países, cidades, continentes e série temporal
 - `GET /api/eventos?limit=60`: últimos eventos (tipo, país, cidade, status HTTP)
 
-## Subir
+## Rodar
 
 ```bash
 docker compose up -d --build                         # site em 127.0.0.1:8091
